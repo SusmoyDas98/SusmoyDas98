@@ -14,6 +14,9 @@
 
 <h2 align="center" style="margin: 0;"><i>GitHub Contributions</i></h2>
 
-<p align="center" style="margin-top: 0;">
+<!-- <p align="center" style="margin-top: 0;">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SusmoyDas98&theme=tokyonight" />
+</p> -->
+<p align="center" style="margin-top: 0;">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SusmoyDas98&theme=tokyonight&title_color=93C5FD&text_color=BFDBFE&bg_color=111827&border_color=334155&icon_color=60A5FA&chart_color=60A5FA" />
 </p>
