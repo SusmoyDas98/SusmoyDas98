@@ -18,5 +18,5 @@
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SusmoyDas98&theme=tokyonight" />
 </p> -->
 <p align="center" style="margin-top: 0;">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SusmoyDas98&theme=tokyonight&title_color=93CFFF&text_color=C7E4FF&bg_color=111827&border_color=334155&icon_color=60B5FF&chart_color=60B5FF" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SusmoyDas98&theme=tokyonight&title_color=83C9D9&text_color=B6DDE3&bg_color=182B38&border_color=365563&icon_color=68B5C2&chart_color=4F9EAD" />
 </p>
